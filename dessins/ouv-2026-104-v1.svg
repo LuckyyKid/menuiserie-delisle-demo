@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" font-family="Consolas, monospace">
+<rect width="1100" height="780" fill="#fff"/>
+<rect x="14" y="14" width="1072" height="752" fill="none" stroke="#231F20" stroke-width="2"/>
+<g font-size="13" fill="#231F20">
+<rect x="760" y="640" width="326" height="126" fill="none" stroke="#231F20"/>
+<text x="772" y="662" font-size="15" font-weight="bold">Menuiserie Delisle inc.</text>
+<text x="772" y="684">Dossier OUV-2026-104   Version 1</text>
+<text x="772" y="704">Fenêtre à battants Lepage, 2 vantaux</text>
+<text x="772" y="724">Dessin : S. Gagnon (fictif)   nov. 2026</text>
+<text x="772" y="744">Échelle 1:12   Cotes en pouces</text>
+<text x="772" y="760" font-size="11" fill="#999">Dessin fictif de démonstration</text>
+</g>
+<rect x="90" y="70" width="279.40000000000003" height="523.6" fill="#f4efe6" stroke="#231F20" stroke-width="3"/><rect x="113.76" y="93.76" width="115.94000000000001" height="476.08000000000004" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="171.73000000000002" y1="93.76" x2="171.73000000000002" y2="569.84"/><line x1="113.76" y1="252.45333333333338" x2="229.70000000000002" y2="252.45333333333338"/><line x1="113.76" y1="411.1466666666667" x2="229.70000000000002" y2="411.1466666666667"/></g><path d="M229.70000000000002 93.76 L113.76 331.8 L229.70000000000002 569.84" fill="none" stroke="#555" stroke-dasharray="8 6"/><rect x="229.70000000000002" y="93.76" width="115.94000000000001" height="476.08000000000004" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="287.67" y1="93.76" x2="287.67" y2="569.84"/><line x1="229.70000000000002" y1="252.45333333333338" x2="345.64000000000004" y2="252.45333333333338"/><line x1="229.70000000000002" y1="411.1466666666667" x2="345.64000000000004" y2="411.1466666666667"/></g><path d="M229.70000000000002 93.76 L345.64000000000004 331.8 L229.70000000000002 569.84" fill="none" stroke="#555" stroke-dasharray="8 6"/><rect x="224.70000000000002" y="305.8" width="10" height="52" fill="#231F20"/><g stroke="#555" fill="#555" font-size="14">
+<line x1="90" y1="50" x2="369.40000000000003" y2="50"/><line x1="90" y1="42" x2="90" y2="58"/><line x1="369.40000000000003" y1="42" x2="369.40000000000003" y2="58"/>
+<text x="229.70000000000002" y="42" text-anchor="middle" stroke="none">31 3/4 po</text></g>
+<g stroke="#555" fill="#555" font-size="14">
+<line x1="70" y1="70" x2="70" y2="593.6"/><line x1="62" y1="70" x2="78" y2="70"/><line x1="62" y1="593.6" x2="78" y2="593.6"/>
+<text x="60" y="331.8" text-anchor="middle" transform="rotate(-90 60 331.8)" stroke="none">59 1/2 po</text></g>
+<g font-size="13" fill="#231F20"><rect x="760" y="40" width="326" height="194" fill="none" stroke="#231F20"/><text x="772" y="62" font-weight="bold">Nomenclature</text><text x="772" y="86">Quantité : 6 unités</text><text x="772" y="108">Produit : gamme Lepage Millwork</text><text x="772" y="130">Essence : Pin, intérieur prêt à peindre</text><text x="772" y="152">Extérieur : revêtement aluminium</text><text x="772" y="174">Vitrage : thermos low-E argon</text><text x="772" y="196">Crémone et paumelles fini noir</text><text x="772" y="218">Carrelage : 2 x 3 par vantail</text></g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" font-family="Consolas, monospace">
+<rect width="1100" height="780" fill="#fff"/>
+<rect x="14" y="14" width="1072" height="752" fill="none" stroke="#231F20" stroke-width="2"/>
+<g font-size="13" fill="#231F20">
+<rect x="760" y="640" width="326" height="126" fill="none" stroke="#231F20"/>
+<text x="772" y="662" font-size="15" font-weight="bold">Menuiserie Delisle inc.</text>
+<text x="772" y="684">Dossier OUV-2026-052   Version 1</text>
+<text x="772" y="704">Fenêtres à battants, 3 sur 2</text>
+<text x="772" y="724">Dessin : M. Tremblay (fictif)   juin 2026</text>
+<text x="772" y="744">Échelle 1:12   Cotes en pouces</text>
+<text x="772" y="760" font-size="11" fill="#999">Dessin fictif de démonstration</text>
+</g>
+<rect x="90" y="70" width="296.625" height="498.75" fill="#f4efe6" stroke="#231F20" stroke-width="3"/><rect x="118.35" y="98.35" width="119.9625" height="442.05" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="178.33125" y1="98.35" x2="178.33125" y2="540.4"/><line x1="118.35" y1="245.7" x2="238.3125" y2="245.7"/><line x1="118.35" y1="393.04999999999995" x2="238.3125" y2="393.04999999999995"/></g><path d="M238.3125 98.35 L118.35 319.375 L238.3125 540.4" fill="none" stroke="#555" stroke-dasharray="8 6"/><rect x="238.3125" y="98.35" width="119.9625" height="442.05" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="298.29375" y1="98.35" x2="298.29375" y2="540.4"/><line x1="238.3125" y1="245.7" x2="358.275" y2="245.7"/><line x1="238.3125" y1="393.04999999999995" x2="358.275" y2="393.04999999999995"/></g><path d="M238.3125 98.35 L358.275 319.375 L238.3125 540.4" fill="none" stroke="#555" stroke-dasharray="8 6"/><rect x="233.3125" y="293.375" width="10" height="52" fill="#231F20"/><g stroke="#555" fill="#555" font-size="14">
+<line x1="90" y1="50" x2="386.625" y2="50"/><line x1="90" y1="42" x2="90" y2="58"/><line x1="386.625" y1="42" x2="386.625" y2="58"/>
+<text x="238.3125" y="42" text-anchor="middle" stroke="none">28 1/4 po</text></g>
+<g stroke="#555" fill="#555" font-size="14">
+<line x1="70" y1="70" x2="70" y2="568.75"/><line x1="62" y1="70" x2="78" y2="70"/><line x1="62" y1="568.75" x2="78" y2="568.75"/>
+<text x="60" y="319.375" text-anchor="middle" transform="rotate(-90 60 319.375)" stroke="none">47 1/2 po</text></g>
+<g font-size="13" fill="#231F20"><rect x="760" y="40" width="326" height="172" fill="none" stroke="#231F20"/><text x="772" y="62" font-weight="bold">Nomenclature</text><text x="772" y="86">Quantité : 3 unités</text><text x="772" y="108">Essence : Cèdre</text><text x="772" y="130">Cadre : 4 1/2 po</text><text x="772" y="152">Vitrage : thermos low-E argon</text><text x="772" y="174">Crémone et paumelles fini noir</text><text x="772" y="196">Finition : teinture naturelle</text></g></svg>

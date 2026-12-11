@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="Consolas, monospace" font-size="16">
+<rect width="900" height="600" fill="#fff"/>
+<rect x="80" y="80" width="740" height="420" fill="none" stroke="#231F20" stroke-width="6"/>
+<line x1="420" y1="80" x2="420" y2="500" stroke="#231F20" stroke-width="4"/>
+<line x1="420" y1="300" x2="820" y2="300" stroke="#231F20" stroke-width="4"/>
+<g stroke="#2f5fa8" stroke-width="8"><line x1="140" y1="500" x2="320" y2="500"/><line x1="480" y1="500" x2="660" y2="500"/><line x1="820" y1="120" x2="820" y2="260"/></g>
+<g fill="#2f5fa8"><text x="160" y="530">F1 pliante 72 x 48</text><text x="500" y="530">F2 pliante 72 x 48</text><text x="680" y="190">F3 pliante 72 x 48</text></g>
+<g fill="#231F20"><text x="180" y="290">Séjour</text><text x="560" y="200">Chambre</text><text x="580" y="410">Cuisine</text>
+<text x="80" y="50" font-size="20">Chalet, plan du rez-de-chaussée (fictif)</text></g>
+</svg>

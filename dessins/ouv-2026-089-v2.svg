@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" font-family="Consolas, monospace">
+<rect width="1100" height="780" fill="#fff"/>
+<rect x="14" y="14" width="1072" height="752" fill="none" stroke="#231F20" stroke-width="2"/>
+<g font-size="13" fill="#231F20">
+<rect x="760" y="640" width="326" height="126" fill="none" stroke="#231F20"/>
+<text x="772" y="662" font-size="15" font-weight="bold">Menuiserie Delisle inc.</text>
+<text x="772" y="684">Dossier OUV-2026-089   Version 2</text>
+<text x="772" y="704">Porte d'entrée jumelle avec imposte</text>
+<text x="772" y="724">Dessin : M. Tremblay (fictif)   oct. 2026</text>
+<text x="772" y="744">Échelle 1:12   Cotes en pouces</text>
+<text x="772" y="760" font-size="11" fill="#999">Dessin fictif de démonstration</text>
+</g>
+<rect x="90" y="60" width="361.15000000000003" height="598.3" fill="#f4efe6" stroke="#231F20" stroke-width="3"/><rect x="108.6" y="78.6" width="323.95000000000005" height="83.69999999999999" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="189.5875" y1="78.6" x2="189.5875" y2="162.29999999999998"/><line x1="270.57500000000005" y1="78.6" x2="270.57500000000005" y2="162.29999999999998"/><line x1="351.5625" y1="78.6" x2="351.5625" y2="162.29999999999998"/></g><rect x="108.6" y="162.3" width="161.97500000000002" height="477.4" fill="#f1e8da" stroke="#231F20" stroke-width="2"/><rect x="137.75549999999998" y="201.98000000000002" width="103.66400000000002" height="208.32" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><rect x="137.75549999999998" y="449.98" width="103.66400000000002" height="148.79999999999998" fill="none" stroke="#231F20" stroke-width="2"/><rect x="270.57500000000005" y="162.3" width="161.97500000000002" height="477.4" fill="#f1e8da" stroke="#231F20" stroke-width="2"/><rect x="299.73050000000006" y="201.98000000000002" width="103.66400000000002" height="208.32" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><rect x="299.73050000000006" y="449.98" width="103.66400000000002" height="148.79999999999998" fill="none" stroke="#231F20" stroke-width="2"/><rect x="254.57500000000005" y="410.3" width="8" height="40" fill="#b08d3c"/><rect x="278.57500000000005" y="410.3" width="8" height="40" fill="#b08d3c"/><g stroke="#555" fill="#555" font-size="14">
+<line x1="90" y1="44" x2="451.15000000000003" y2="44"/><line x1="90" y1="36" x2="90" y2="52"/><line x1="451.15000000000003" y1="36" x2="451.15000000000003" y2="52"/>
+<text x="270.57500000000005" y="36" text-anchor="middle" stroke="none">58 1/4 po</text></g>
+<g stroke="#555" fill="#555" font-size="14">
+<line x1="70" y1="60" x2="70" y2="658.3000000000001"/><line x1="62" y1="60" x2="78" y2="60"/><line x1="62" y1="658.3000000000001" x2="78" y2="658.3000000000001"/>
+<text x="60" y="359.15000000000003" text-anchor="middle" transform="rotate(-90 60 359.15000000000003)" stroke="none">96 1/2 po</text></g>
+<g font-size="13" fill="#231F20"><rect x="760" y="40" width="326" height="216" fill="none" stroke="#231F20"/><text x="772" y="62" font-weight="bold">Nomenclature</text><text x="772" y="86">Quantité : 1 porte jumelle</text><text x="772" y="108">Essence : Acajou</text><text x="772" y="130">Cadre : 6 po</text><text x="772" y="152">Vitrage : thermos trempé</text><text x="772" y="174">Paumelles à roulement, 4 par vantail</text><text x="772" y="196">Quincaillerie : laiton poli</text><text x="772" y="218">Seuil d'aluminium, coupe-froid</text><text x="772" y="240">Ouverture : vers l'intérieur</text></g><g font-size="13" fill="#AA182C"><text x="40" y="750">Révision : change order CO-1 : poignées laiton, imposte à 4 carreaux</text></g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" font-family="Consolas, monospace">
+<rect width="1100" height="780" fill="#fff"/>
+<rect x="14" y="14" width="1072" height="752" fill="none" stroke="#231F20" stroke-width="2"/>
+<g font-size="13" fill="#231F20">
+<rect x="760" y="640" width="326" height="126" fill="none" stroke="#231F20"/>
+<text x="772" y="662" font-size="15" font-weight="bold">Menuiserie Delisle inc.</text>
+<text x="772" y="684">Dossier OUV-2026-118   Version 1</text>
+<text x="772" y="704">Fenêtres à battants, réplique identique</text>
+<text x="772" y="724">Dessin : M. Tremblay (fictif)   déc. 2026</text>
+<text x="772" y="744">Échelle 1:12   Cotes en pouces</text>
+<text x="772" y="760" font-size="11" fill="#999">Dessin fictif de démonstration</text>
+</g>
+<rect x="90" y="70" width="326.025" height="550.275" fill="#f4efe6" stroke="#231F20" stroke-width="3"/><rect x="114.84" y="94.84" width="138.17249999999999" height="500.59499999999997" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="183.92624999999998" y1="94.84" x2="183.92624999999998" y2="595.435"/><line x1="114.84" y1="261.705" x2="253.0125" y2="261.705"/><line x1="114.84" y1="428.56999999999994" x2="253.0125" y2="428.56999999999994"/></g><path d="M253.0125 94.84 L114.84 345.1375 L253.0125 595.435" fill="none" stroke="#555" stroke-dasharray="8 6"/><rect x="253.0125" y="94.84" width="138.17249999999999" height="500.59499999999997" fill="#eef4f7" stroke="#231F20" stroke-width="2"/><g stroke="#231F20" stroke-width="2.5"><line x1="322.09875" y1="94.84" x2="322.09875" y2="595.435"/><line x1="253.0125" y1="261.705" x2="391.18499999999995" y2="261.705"/><line x1="253.0125" y1="428.56999999999994" x2="391.18499999999995" y2="428.56999999999994"/></g><path d="M253.0125 94.84 L391.18499999999995 345.1375 L253.0125 595.435" fill="none" stroke="#555" stroke-dasharray="8 6"/><rect x="248.0125" y="319.1375" width="10" height="52" fill="#231F20"/><g stroke="#555" fill="#555" font-size="14">
+<line x1="90" y1="50" x2="416.025" y2="50"/><line x1="90" y1="42" x2="90" y2="58"/><line x1="416.025" y1="42" x2="416.025" y2="58"/>
+<text x="253.0125" y="42" text-anchor="middle" stroke="none">35 7/16 po</text></g>
+<g stroke="#555" fill="#555" font-size="14">
+<line x1="70" y1="70" x2="70" y2="620.275"/><line x1="62" y1="70" x2="78" y2="70"/><line x1="62" y1="620.275" x2="78" y2="620.275"/>
+<text x="60" y="345.1375" text-anchor="middle" transform="rotate(-90 60 345.1375)" stroke="none">59 13/16 po</text></g>
+<g font-size="13" fill="#231F20"><rect x="760" y="40" width="326" height="216" fill="none" stroke="#231F20"/><text x="772" y="62" font-weight="bold">Nomenclature</text><text x="772" y="86">Quantité : 4 unités identiques</text><text x="772" y="108">Essence : Pin blanc</text><text x="772" y="130">Cadre : 4 1/2 po</text><text x="772" y="152">Vitrage : thermos, verre étiré</text><text x="772" y="174">Petits bois : 7/8 po, profil à doucine</text><text x="772" y="196">Crémone et paumelles, fini noir</text><text x="772" y="218">Fileurs de compensation : 4</text><text x="772" y="240">Finition : peint blanc cassé</text></g></svg>
